@@ -2,11 +2,12 @@
 
 A hackathon Trip Day Planner built with **React + Vite** and **Node + Express**, powered by **Produck's REST API** (`https://agentic.tryproduck.com/api/v1`).
 
-**Live Demo:**   
+**Live Demo:** https://daycraft-gamma.vercel.app/
 
 ## Screenshots
 
 ![alt text](image.png)
+
 ![alt text](image-1.png)
 
 ## Features
